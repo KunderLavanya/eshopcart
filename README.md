@@ -15,7 +15,7 @@ Efficient Database Management: Django's built-in Object-Relational Mapping (ORM)
 **HTML, CSS,Bootstrap,JavaScript,jQery,Ajax:** Front-end technologies used to create a visually appealing and interactive user interface.
 **Virtual Payment Gateway Integration:** Integration with a virtual payment gateway to simulate secure online transactions.
 
-Access the website in your browser at: ***https://rahul620607.pythonanywhere.com/***
+
 
 ***Contributing-***
 Contributions are welcome! If you'd like to contribute to this project, please follow these steps:
@@ -28,4 +28,4 @@ Open a pull request and provide a detailed description of your changes
 We would like to express our gratitude to the Django community and all the open-source contributors who have made this project possible.
 
 ***Contact me-***
-For any inquiries or feedback, please email us at rahulshamr620607@gmail.com
+For any inquiries or feedback, please email us at lavanyakunder0@gmail.com
